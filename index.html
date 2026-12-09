@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avotra Ryan | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#accueil">Ryan.</a>
+      <button id="menu-btn" aria-expanded="false" aria-controls="menu">
+        Menu
+      </button>
+      <nav id="menu">
+        <a href="#projets">Projets</a>
+        <a href="#distinctions">Distinctions</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="accueil" class="hero">
+        <div>
+          <p class="label">En fin de Licence SIO · je cherche un stage</p>
+          <h1>Avotra Ryan Ramaroson Rakotonirainy</h1>
+          <p>
+            Étudiant en Services Informatiques aux Organisations à ESMIA
+            Innovation. Je développe des backends et je m'intéresse à l'analyse
+            de données, à l'IA et aux réseaux.
+          </p>
+          <a class="btn" href="#projets">Voir mes projets</a>
+          <a class="btn ghost" href="mailto:rakotonirainyavotraryan@gmail.com"
+            >Me contacter</a
+          >
+        </div>
+        <img src="images/photo.png" alt="Photo d'Avotra Ryan" />
+      </section>
+
+      <section class="stats">
+        <div>
+          <strong data-count="3">3</strong
+          ><span>podiums en hackathons de données et d'IA</span>
+        </div>
+        <div>
+          <strong data-count="5">4</strong
+          ><span>applications fonctionnelles (non hébergées)</span>
+        </div>
+      </section>
+
+      <section id="projets">
+        <h2>Projets</h2>
+        <div class="filters">
+          <button class="active" data-filter="all">Tous</button>
+          <button data-filter="backend">Backend</button>
+          <button data-filter="fullstack">Full stack</button>
+          <button data-filter="mobile">Mobile</button>
+        </div>
+        <div class="grid">
+          <article class="card reveal" data-type="backend">
+            <!-- Photo provisoire : remplacez par images/flowstock.jpg -->
+            <img
+              src="https://picsum.photos/seed/flowstock/800/450"
+              alt="Illustration du projet Flow-Stock"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="label">Projet client</p>
+              <h3>Flow-Stock</h3>
+              <p>
+                Application de gestion de stock pour un client à Madagascar.
+                J'ai conçu le backend de bout en bout.
+              </p>
+              <ul class="tags">
+                <li>Python</li>
+                <li>Django</li>
+              </ul>
+              <a
+                href="https://github.com/TheCatWhite/FlowStock"
+                target="_blank"
+                rel="noopener"
+                >Voir le code →</a
+              >
+            </div>
+          </article>
+          <article class="card reveal" data-type="fullstack">
+            <!-- Photo provisoire : remplacez par images/factcheck.jpg -->
+            <img
+              src="https://picsum.photos/seed/factcheck/800/450"
+              alt="Illustration du projet FactCheck Mada"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="label">Investigation</p>
+              <h3>FactCheck Mada</h3>
+              <p>
+                Plateforme pour les journalistes malgaches : retrouver la «
+                Source Zéro » d'une rumeur, documenter sa propagation (Facebook,
+                Messenger, WhatsApp, TikTok, YouTube, web) et produire une fiche
+                de vérification.
+              </p>
+              <ul class="tags">
+                <li>Django REST</li>
+                <li>Angular</li>
+              </ul>
+              <a
+                href="https://github.com/TheCatWhite/Projet-Fanilo"
+                target="_blank"
+                rel="noopener"
+                >Voir le code →</a
+              >
+            </div>
+          </article>
+          <article class="card reveal" data-type="fullstack mobile">
+            <!-- Photo provisoire : remplacez par images/dechets.jpg -->
+            <img
+              src="https://picsum.photos/seed/dechets/800/450"
+              alt="Illustration du projet Gestion des déchets"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="label">Web et mobile</p>
+              <h3>Gestion des déchets</h3>
+              <p>Système full stack de gestion des déchets à Antananarivo.</p>
+              <ul class="tags">
+                <li>Django</li>
+                <li>React</li>
+                <li>React Native</li>
+              </ul>
+              <a
+                href="https://github.com/TheCatWhite/Gestions_dechets"
+                target="_blank"
+                rel="noopener"
+                >Voir le code →</a
+              >
+            </div>
+          </article>
+          <article class="card reveal" data-type="backend">
+            <!-- Photo provisoire : remplacez par images/laravel.jpg -->
+            <img
+              src="https://picsum.photos/seed/laravel/800/450"
+              alt="Illustration du projet Gestion de stock Laravel"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="label">Apprentissage</p>
+              <h3>Gestion de stock Laravel</h3>
+              <p>
+                Projet backend pour mettre en pratique PHP et Laravel, avec des
+                vues Blade.
+              </p>
+              <ul class="tags">
+                <li>PHP</li>
+                <li>Laravel</li>
+                <li>Blade</li>
+              </ul>
+              <a
+                href="https://github.com/TheCatWhite/Gestion-Stock-Laravel"
+                target="_blank"
+                rel="noopener"
+                >Voir le code →</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="distinctions">
+        <h2>Distinctions</h2>
+        <ul class="awards">
+          <li class="reveal">
+            <div><strong>1re place</strong><span>2026</span></div>
+            <div>
+              <h3>Hackathon IndabaX, prototypage</h3>
+              <p>
+                Classification de la qualité de la vanille par Random Forest,
+                puis détermination de son prix sur le marché.
+              </p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div><strong>3e place</strong><span>2026</span></div>
+            <div>
+              <h3>Hackathon GSN 2.0</h3>
+              <p>
+                Application à 3 agents IA pour recenser, réguler et contrôler
+                les tuk-tuks et cyclo-pousses à Toamasina.
+              </p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div><strong>22e sur 60</strong><span>2026</span></div>
+            <div>
+              <h3>Hackathon IndabaX, météo</h3>
+              <p>
+                Prévision météo à partir de cartes satellite de précipitations.
+              </p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div><strong>Champion</strong><span>2026</span></div>
+            <div>
+              <h3>Hackathons d'algorithmique</h3>
+              <p>Plusieurs victoires à ESMIA Innovation.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div><strong>Coup de cœur</strong><span>2025</span></div>
+            <div>
+              <h3>Hackathon interne ESMIA Innovation</h3>
+              <p>Système de suivi de l'évolution des femmes enceintes.</p>
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <section id="competences">
+        <h2>Compétences</h2>
+        <div class="grid three">
+          <div class="box reveal">
+            <h3>Backend</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Django</li>
+              <li>Spring Boot</li>
+              <li>PHP</li>
+              <li>Laravel</li>
+            </ul>
+          </div>
+          <div class="box reveal">
+            <h3>Web et mobile</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>React Native</li>
+            </ul>
+          </div>
+          <div class="box reveal">
+            <h3>Données et IA</h3>
+            <ul class="tags">
+              <li>Jupyter Lab</li>
+              <li>Random Forest</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+            </ul>
+          </div>
+          <div class="box reveal">
+            <h3>Outils</h3>
+            <ul class="tags">
+              <li>Docker</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Bash</li>
+            </ul>
+          </div>
+          <div class="box reveal">
+            <h3>Réseaux</h3>
+            <ul class="tags">
+              <li>TCP/IP</li>
+              <li>IPv4/IPv6</li>
+              <li>VLAN</li>
+              <li>STP</li>
+              <li>EtherChannel</li>
+              <li>HSRP</li>
+              <li>NAT</li>
+              <li>Cisco</li>
+            </ul>
+          </div>
+          <div class="box reveal">
+            <h3>Systèmes</h3>
+            <ul class="tags">
+              <li>Linux</li>
+              <li>VirtualBox</li>
+              <li>VMware</li>
+              <li>Active Directory</li>
+              <li>DHCP</li>
+              <li>DNS</li>
+              <li>SSH</li>
+              <li>FTP</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="parcours">
+        <h2>Parcours</h2>
+        <div class="grid">
+          <div class="box">
+            <h3>Formation</h3>
+            <p>
+              <strong>2024 – aujourd'hui</strong><br />Licence SIO (3e année),
+              ESMIA Innovation
+            </p>
+            <p>
+              <strong>2023 – 2024</strong><br />Baccalauréat français, Hibiscus
+              Besarety
+            </p>
+            <p>
+              <strong>Langues</strong><br />Malagasy (maternelle), français
+              (DELF B2), anglais (débutant)
+            </p>
+          </div>
+          <div class="box">
+            <h3>Certifications et participations</h3>
+            <p>
+              <strong>2026</strong><br />Formation Orange : fabrication d'art
+              numérique et introduction aux microcontrôleurs
+            </p>
+            <p><strong>2026</strong><br />Participation au hackathon IndabaX</p>
+            <p>
+              <strong>2025</strong><br />Orange Summer Challenge · Cisco Summer
+              Challenge
+            </p>
+            <p>
+              <strong>2024</strong><br />DELF B2, Alliance Française de
+              Tananarive
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>Contact</h2>
+      <p>Disponible pour échanger au sujet d'un stage.</p>
+      <p>
+        <a href="mailto:rakotonirainyavotraryan@gmail.com"
+          >rakotonirainyavotraryan@gmail.com</a
+        ><br />038 79 304 08
+      </p>
+      <p>
+        <a href="https://github.com/TheCatWhite" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        ·
+        <a
+          href="https://linkedin.com/in/avotraryan-rakotonirainy-116ba5351"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+      </p>
+      <p>© <span id="year">2026</span> Avotra Ryan</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
